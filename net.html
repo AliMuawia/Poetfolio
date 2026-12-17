@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetFlix</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+  <style>
+    body{
+    background-color: black;
+}
+.hero{
+    background-image: url(hero.jpg);
+    background-position: center;
+    background-size: max(1000px,100vw);
+    background-repeat: no-repeat;
+    height: 80vh;
+    display: flex;
+    justify-content: space-around;
+    gap: 550px;
+    z-index: -1;
+    opacity: 0.999;
+    
+}
+.hero::before{
+    content:"";
+position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 81.5vh;
+     background-color: rgba(0, 0, 0, 0.8);
+z-index: -1;
+}
+.onea{
+      background-color: transparent;
+    height:32px;
+    width: 75px;
+    border-radius: 3px;
+    color: white;
+    margin-top:333 px;
+    border: none;
+}
+.oneb{
+    background-color: #E50914;
+    height: 32px;
+    width: 75px;
+    border-radius: 3px;
+    color: white;
+    margin-top: 20px;
+    z-index: 1;
+    border: none;
+}
+
+
+.oneb:hover{
+    background-color:#b00710 ;
+    cursor: pointer;
+}
+.logo{
+    background-image: url(logo.png);  
+    background-repeat: no-repeat;    
+    width: 200px;
+    height: 90px;
+}
+.unl{
+    color: white;
+    width: 508px;
+    height: 100px;
+    display: flex;
+    position: absolute;
+    top: 170px;
+    display: flex;
+    font-size: 40px;
+    font-family:  sans-serif;
+    text-align: center;
+}
+.start{
+    color: white;
+    text-align: center;
+    position: absolute;
+    top: 290px;
+    font-size: 15.5px;
+    font-family: sans-serif;
+}
+.ready{
+    color: white;
+    text-align: center;
+    position: absolute;
+    top: 340px;
+    font-size: 16px;
+    font-family: sans-serif; 
+}
+.in{
+    width: 310px;
+    height: 56px;
+     background-color: transparent;
+    position: absolute;
+    top: 390px;
+    left: 375px;
+    font-size: 16px;
+    font-family: sans-serif; 
+    border: 1px solid #b4b4b4;
+    border-radius: 3px;
+    padding-left: 13px;
+    font-family: sans-serif;
+    color: white;
+}
+.in:hover{
+    border: 3px solid white;
+}
+.get{
+     width: 170px;
+    height: 59px;
+     background-color: #E50914;
+    position: absolute;
+    top: 390px;
+    left: 715px;
+    font-size: 20px;
+    font-family: sans-serif; 
+    border-radius: 3px;
+    padding-left: 13px;
+    font-family: sans-serif;
+    color: white;
+    border: none;
+}
+.get:hover{
+background-color: #b00710;
+cursor: pointer;
+}
+.bar{
+    background-image: url(bar.PNG);
+    width: 1260px;
+    height: 50px;
+    color: aqua;
+}
+.ter{
+    width: 1213px;
+    height: 36px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 25px;
+    position: relative;
+    left: 70px;
+}
+.movie{
+display: flex;
+justify-content: center;
+gap: 35px;
+height: 300px;
+}
+.onep{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(onep.jpg);
+    
+}
+.onep:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.twop{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(twop.jpg);
+}
+.twop:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.threep{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(threep.jpg);
+}
+.threep:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.fourp{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(fourp.jpg);
+}
+.fourp:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.fivep{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(fivep.jpg);
+}
+.fivep:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.sixp{
+    border-radius: 7px;
+    width: 155px;
+    height: 215px;
+    background-size: cover;
+    background-color: aqua;
+    background-image: url(sixp.jpg);
+}
+.sixp:hover{
+    cursor: pointer;
+    height: 220px;
+    width: 160;
+}
+.boxb{
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+}
+.oneB{
+    width: 540px;
+    height: 185px;
+    background-color: aqua;
+    background-image: url(oneb.PNG);
+    border-radius: 30px;
+}
+.twob{
+    width: 540px;
+    height: 185px;
+    background-color: aqua;
+    background-image: url(twob.PNG);
+    border-radius: 30px;
+}
+.boxa{
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+    margin-top: 19px;
+    margin-left: 5px;
+}
+.threeb{
+    width: 540px;
+    height: 185px;
+    background-color: aqua;
+    background-image: url(threeb.PNG);
+    border-radius: 30px;
+}
+.fourb{
+    width: 540px;
+    height: 185px;
+    background-color: aqua;
+    background-image: url(fourb.PNG);
+    border-radius: 30px;
+}
+.faq{
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+font-size: 24px;
+}
+
+.onef{
+    display: flex;
+    justify-content: space-around;
+    gap: 800px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.onef:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.twof{
+    display: flex;
+    justify-content: space-around;
+    gap: 640px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.twof:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.threef{
+    display: flex;
+    justify-content: space-around;
+    gap: 760px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.threef:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.fourf{
+    display: flex;
+    justify-content: space-around;
+    gap: 790px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.fourf:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.fivef{
+    display: flex;
+    justify-content: space-around;
+    gap: 655px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.fivef:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.sixf{
+    display: flex;
+    justify-content: space-around;
+    gap: 705px;
+    font-family: sans-serif;
+    color: white;
+    background-color: #343434;
+    width: 1112px;
+    height: 90px;
+    font-size: 26px;
+    align-items: center;
+}
+.sixf:hover{
+    transition:ease-in 0.2s;
+    background-color: #414141;
+    cursor: pointer;
+}
+.foo{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.int{
+    width: 480px;
+    height: 54px;
+     background-color: transparent;
+    
+    font-size: 16px;
+    font-family: sans-serif; 
+    border: 1px solid #b4b4b4;
+    border-radius: 3px;
+    padding-left: 13px;
+    font-family: sans-serif;
+    color: white;
+    
+}
+.int:hover{
+    border: 3px solid white;
+}
+.gett{
+     width: 180px;
+    height: 58px;
+     background-color: #E50914;
+    font-size: 20px;
+    font-family: sans-serif; 
+    border-radius: 3px;
+    padding-left: 13px;
+    font-family: sans-serif;
+    color: white;
+    border: none;
+    
+}
+.gett:hover{
+background-color: #b00710;
+cursor: pointer;
+}
+.li{
+    color: #AfAfAf;
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr;
+    position: relative;
+    gap: 20px;
+    position: relative;
+    left: 35px;
+    top: 20px;
+    font-family: sans-serif;
+}
+.que{
+    width: 295px;
+    color: #AfAfAf;
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+}
+.English{
+    background-color: transparent;
+    width: 123px;
+    height: 32px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-top: 100px;
+    padding: 6px 14px 6px 34px;
+    border-radius: 4px;
+    position: relative;
+    left: 69px;
+}
+  </style>
+    <div class="hero">
+       <img src="logo.png" alt="logo" class="logo" >
+     <a href="#" class="onea">  <button class="oneb">sign in</button> </a>
+       <p class="unl">Unlimited movies, TV  shows, and more</p>
+       <p class="start">Starts at Rs 250. Cancel anytime.</p>
+       <p class="ready">Ready to watch? Enter your email to create or restart your membership.</p>
+       <input type="text" placeholder="Email address" class="in">
+       <button class="get">Get Started ></button>
+    </div>
+    <div class="bar"></div>
+    <main>
+      <p class="ter">Trending Now</p>
+      <div class="movie">
+      <div class="onep"></div>
+      <div class="twop"></div>
+      <div class="threep"></div>
+      <div class="fourp"></div>
+      <div class="fivep"></div>
+      <div class="sixp"></div>
+      </div>
+      <p class="ter">More Reasons to Join</p>
+      <div class="boxb">
+      <div class="oneB"></div>
+      <div class="twob"></div>
+      </div>
+      <div class="boxa">
+      <div class="threeb"></div>
+      <div class="fourb"></div>
+      </div>
+      <p class="ter">Frequently Asked Questions</p>
+      <div class="faq">
+      <p class="onef">What is Netflix?<i class="fa-solid fa-plus"></i></p>
+      <p class="twof">How much does Netflix cost?<i class="fa-solid fa-plus"></i></p>
+      <p class="threef">Where can I watch?<i class="fa-solid fa-plus"></i></p>
+      <p class="fourf">How do I cancel?<i class="fa-solid fa-plus"></i></p>
+      <p class="fivef">What can I watch on Netflix?<i class="fa-solid fa-plus"></i></p>
+      <p class="sixf">Is Netflix good for Kids?<i class="fa-solid fa-plus"></i></p>
+      </div>
+    </main>
+ <footer>
+  <div class="foo">
+   <input type="text" placeholder="Email address" class="int">
+       <button class="gett">Get Started ></button>
+       </div>
+      <a href="#" class="que"> <p class="que">Questions? Contact us.</p></a>
+        <div class="li">
+        <a href="#" class="li">FAQ</a>
+        <a href="#" class="li">Help Center </a>
+        <a href="#" class="li">Accoun</a>
+        <a href="#" class="li">Medical Center</a>
+        <a href="#" class="li">Investor Relations</a>
+        <a href="#" class="li">Jobs</a>
+        <a href="#" class="li">Way to Watch</a>
+        <a href="#" class="li">Term of Use</a>
+        <a href="#" class="li">Privacy.</a>
+        <a href="#" class="li">Cookie Preferences</a>
+        <a href="#" class="li">Corporate Information</a>
+        <a href="#" class="li">Contact Us</a>
+        <a href="#" class="li">Speed Test</a>
+        <a href="#" class="li">Legal Notices</a>
+        <a href="#" class="li">Only on Netflix</a>
+       </div>
+       <select name="English" class="English">
+       <option value="English">English</option>
+       </select>
+ </footer>
+</body>
+</html>

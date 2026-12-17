@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio: Contact</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        main{
+            /* background-color: #5cd34d; */
+            position: relative;
+            bottom: 160px;
+        }
+       
+    </style>
+      <div class="hero" ></div>
+    <nav>
+        <div class="navbar">
+            <div class="name"><a href="" class="listChild">Ali Muawia</a></div>
+            <div class="list">
+                 
+                <ul>
+                    <li class="listChild" ><a href="index.html" class="listChild">Home</a></li>
+                    <li class="listChild"><a href="work.html" class="listChild">Works</a></li>
+                    <li class="listChild"><a href="service.html" class="listChild">My Services</a></li>
+                    <li class="listChild"><a href="skill.html" class="listChild">Skills</a></li>
+                    <li class="listChild nDot"></li>
+                    <button class="Contact"  onclick="window.location.href='contact.html'">Contact me</button>
+                   
+                    
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+<main>
+    
+<h1 class="contText"><span>Contact</span> Me</h1>
+
+<div class="contact">
+    <div class="contactP">
+        <input type="text" placeholder="Name" class="contInput" id="name">
+        <input type="text" placeholder="Email" class="contInput" id="email">
+        <textarea name="" id="message" class="contInput ContTextarea" placeholder="Message"></textarea >
+         <button class="btn2 arrow2" id="send">Send Message<i class="fa-solid fa-arrow-right arrow"></i></button>
+         <div id="success" style="font-family:sans-serif ; font-weight: 700;
+         visibility: hidden;">Message Sent successfully ✅</div>
+    </div>
+    <div class="contactP contact2">
+        <div class="Email">
+            <div class="eChild1">
+                <div class="contIcon">
+                    <i class="fa-regular fa-envelope" style="color: #5cd34d;""></i>
+                </div>
+                <div class="contentText">
+                    <div class="emailWord">Email</div>
+                    <div class="emailText">muhammadmuawia111@gmail.com</div>
+                </div>
+            </div>
+            <div class="eChild2">
+                <i class="fa-solid fa-arrow-up eChild2""></i>
+            </div>
+        </div>
+        <div class="Email">
+            <div class="eChild1">
+                <div class="contIcon">
+                    <i class="fa-solid fa-phone" style="color: #5cd34d;""></i>
+                    
+                </div>
+                <div class="contentText" style="display: flex;flex-direction: column; justify-content: center;">
+                    <div class="emailWord">Phone Number</div>
+                    <div class="emailText">03135114051</div>
+                </div>
+            </div>
+            <div class="eChild2">
+                <i class="fa-solid fa-arrow-up eChild2""></i>
+            </div>
+        </div>
+        <div class="Email">
+             <div class="eChild1">
+                <div class="contIcon">
+                    <i class="fa-solid fa-location-dot" style="color: #5cd34d;""></i>
+                </div>
+                <div class="contentText">
+                    <div class="emailWord">Location</div>
+                    <div class="emailText" style="width: 110px;">Pakistan, Punjab, Rawalpindi</div>
+                </div>
+            </div>
+            <div class="eChild2">
+                <i class="fa-solid fa-arrow-up eChild2""></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+</main>
+<script src="contact.js"></script>
+</body>
+</html>
